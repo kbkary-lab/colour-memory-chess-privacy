@@ -1,95 +1,496 @@
-RANGLUME: COLOUR MEMORY
-Privacy Policy for Ranglume: Colour Memory
-Effective / Last Updated Date: 15 December 2026
-Application Package: com.karanbhatia.colourmemorychess (displayed in-app as Ranglume)
-Developer: Karan Bhatia
-At a Glance
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Ranglume: Colour Memory</title>
+  <meta name="description" content="Privacy Policy for Ranglume: Colour Memory, an offline colour-memory board game for Android.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://kbkary-lab.github.io/colour-memory-chess-privacy/">
 
-Developer-controlled data collection: Ranglume: Colour Memory does not require an account, does not ask for personal information, and does not transmit data to developer servers or analytics/ad services.
-Local settings only: Only six non-personal app preferences are saved locally on your device. Active game boards, scores, and move history stay in temporary memory during play and are not saved as persistent history.
-No internet permission: The App does not request Android's INTERNET permission. Tapping Privacy Policy on the Home screen opens this webpage in your device's external web browser.
-OS backup & platform behaviour: If Android Backup or Device Transfer is enabled on your device, Android/Google backup services may back up or transfer your local settings file according to your device and Google Account settings.
-1. Scope and Developer Identity #
+  <meta property="og:title" content="Privacy Policy — Ranglume: Colour Memory">
+  <meta property="og:description" content="Privacy Policy for Ranglume: Colour Memory, an offline colour-memory board game for Android.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kbkary-lab.github.io/colour-memory-chess-privacy/">
+  <meta property="og:site_name" content="Ranglume: Colour Memory">
 
-This Privacy Policy describes how the Android mobile application Ranglume: Colour Memory (displayed in-app as Ranglume, referred to in this policy as “the App”) handles information on your device.
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Privacy Policy — Ranglume: Colour Memory",
+      "headline": "Privacy Policy for Ranglume: Colour Memory",
+      "description": "Privacy Policy for Ranglume: Colour Memory, an offline colour-memory board game for Android.",
+      "url": "https://kbkary-lab.github.io/colour-memory-chess-privacy/",
+      "inLanguage": "en",
+      "about": {
+        "@type": "MobileApplication",
+        "name": "Ranglume: Colour Memory",
+        "alternateName": "Ranglume",
+        "operatingSystem": "Android"
+      }
+    }
+  </script>
 
-The App is published by Karan Bhatia. This policy also applies to this static Privacy Policy webpage hosted at https://kbkary-lab.github.io/colour-memory-chess-privacy/.
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #faf7f2;
+      --surface: #ffffff;
+      --surface-muted: #f3ede2;
+      --border: #ddd2c0;
+      --text: #221c16;
+      --text-muted: #5c5044;
+      --accent: #7a3e16;
+      --accent-hover: #5b2c0d;
+      --code-bg: #efe8dc;
+    }
 
-2. Preferences Stored Locally on Your Device #
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #171411;
+        --surface: #211c17;
+        --surface-muted: #2a241e;
+        --border: #3d342b;
+        --text: #f3ece2;
+        --text-muted: #c2b6a6;
+        --accent: #e09f67;
+        --accent-hover: #f2be8f;
+        --code-bg: #2f2820;
+      }
+    }
 
-To remember your choices between app launches, the App stores six non-personal settings locally inside its private Android Jetpack DataStore file (datastore/user_settings.preferences_pb):
+    * {
+      box-sizing: border-box;
+    }
 
-Setting	Stored Key	Default Value	Purpose
-Sound Effects	sound_enabled	Enabled (true)	Controls whether local sound effects play during UI and board interactions.
-Haptics	haptics_enabled	Enabled (true)	Controls whether tactile vibration feedback plays on supported devices using Android's VIBRATE permission.
-Reduced Motion	reduced_motion	Disabled (false)	Minimizes peg animations, screen transitions, and ambient backdrop particle effects.
-Colour Assist	colour_assist	Disabled (false)	Displays distinct geometric symbols alongside colour names on the target indicator and revealed pegs.
-Selected Level	selected_level	Level 3	Remembers your last selected level in Level Select (Levels 1–3 in Solo mode; Level 3 in VS Computer mode).
-Selected Visual Theme	selected_theme	DEFAULT (Royal Mahogany)	Remembers your chosen visual theme: Royal Mahogany, Enchanted Forest, Midnight Rain, Deep Ocean, Crystal Stream, or Cozy Hearth.
-These six entries contain configuration choices only. The App does not store names, email addresses, contacts, device identifiers, advertising IDs, or location data, and does not use SharedPreferences, local SQL/Room databases, or external storage files.
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      color: var(--text);
+      background-color: var(--bg);
+    }
 
-3. Temporary In-Memory Gameplay State #
+    header.page-header {
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 2rem 1.25rem 1.75rem;
+    }
 
-All active gameplay and match state—including peg positions, target colours, player and computer scores, combos, move counts, accuracy percentages, the computer opponent's observations of revealed pegs during a round, and temporary session or UI deduplication identifiers—is kept in temporary device memory (RAM) and short-lived Android UI/navigation state during play. Temporary gameplay and round-summary results state (such as final score, opponent score, move counts, accuracy, best combo, and pegs collected) may remain in memory and Android UI/navigation state while the Results screen is displayed.
+    .container {
+      max-width: 48rem;
+      margin: 0 auto;
+    }
 
-The App does not maintain persistent match history, career statistics, high-score tables, or leaderboards, and does not write match records to disk or transmit them off your device. Temporary gameplay and results state is cleared when replaced by a new round or navigation flow, and is disposed of when the relevant app session ends (for example, when the App task or process is closed).
+    .brand-eyebrow {
+      margin: 0 0 0.35rem;
+      font-size: 0.875rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
 
-4. Network Access, Permissions, and Technical Limitations #
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(1.65rem, 3vw, 2.15rem);
+      line-height: 1.2;
+    }
 
-The App declares only the standard android.permission.VIBRATE permission (used solely for haptic feedback when Haptics is enabled) and a package-visibility <queries> entry for external https browser links. The App does not request android.permission.INTERNET or ACCESS_NETWORK_STATE, contains no HTTP clients or embedded WebViews, and requests no sensitive runtime permissions (such as location, camera, microphone, contacts, notifications, or storage).
+    .meta-line {
+      margin: 0.25rem 0;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
 
-What the absence of internet permission does and does not guarantee
-Because the App does not request internet permission, the App's own code cannot initiate direct network connections to developer servers or third-party endpoints. However, the absence of internet permission inside the App binary does not prevent network activity performed outside the App by your operating system, app store, or browser:
+    main.container {
+      padding: 1.75rem 1.25rem 3rem;
+    }
 
-Android Backup Services: If Android Backup is enabled in your device and Google Account settings, the Android operating system may transmit backed-up preference data to Google's backup servers outside the App's direct control (see Section 5).
-Google Play & OS Diagnostics: Depending on your Android and Google Play settings, Google Play Services and the Android OS may collect or transmit standard store, update, or stability telemetry (such as Android Vitals crash/ANR diagnostics) independently of the App.
-External Browser Navigation: Opening the Privacy Policy link from the Home screen hands the static policy URL to your device's web browser, which uses its own network permission to load this page (see Section 6).
-When an internal error occurs (such as a settings read/write issue or failure to launch a browser), the App may write a brief technical warning to Android's on-device system log (logcat). These log entries contain no personal information, URLs, or gameplay records, and the App itself never transmits them off your device.
+    .summary-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.15rem 1.25rem;
+      margin-bottom: 2rem;
+    }
 
-5. Android Backup and Device-to-Device Transfer #
+    .summary-card h2 {
+      margin-top: 0;
+      font-size: 1.1rem;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
 
-The App supports Android's built-in backup and device transfer framework (android:allowBackup="true"). In the App's backup configuration (backup_rules.xml for Android 11 and earlier; data_extraction_rules.xml for Android 12 and later), cloud backup and device-to-device transfer are scoped specifically to the local preferences file: datastore/user_settings.preferences_pb.
+    h2 {
+      margin-top: 2.25rem;
+      margin-bottom: 0.75rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 1.3rem;
+      line-height: 1.3;
+      scroll-margin-top: 1rem;
+    }
 
-If Android Backup or device-to-device transfer is enabled on your device, Android and Google backup services may automatically back up your six saved preferences to your Google Account or transfer them to a new device during setup. Backup availability, retention, and deletion are controlled by Android, your device manufacturer, and applicable Google Account settings (and subject to their respective backup policies), rather than by the App. The developer has no access to your backups.
+    h3 {
+      margin-top: 1.4rem;
+      margin-bottom: 0.5rem;
+      font-size: 1.05rem;
+    }
 
-6. Static Privacy Policy Link & Webpage Hosting #
+    p {
+      margin: 0.75rem 0;
+    }
 
-The App's Home screen provides a Privacy Policy button. Tapping it launches an external web browser installed on your device (via an Android ACTION_VIEW / CATEGORY_BROWSABLE intent) to open this static webpage hosted on GitHub Pages at: https://kbkary-lab.github.io/colour-memory-chess-privacy/.
+    ul, ol {
+      margin: 0.65rem 0 1rem;
+      padding-left: 1.4rem;
+    }
 
-App Data Handling: The App itself does not append query parameters, user identifiers, local preferences, or gameplay values to the URL, does not perform web requests itself, and does not receive web server access logs. Standard Android intent handling may notify the chosen browser of the launching app package, and the visited link may appear in your browser history according to your browser settings.
-Webpage Hosting (GitHub Pages): Separate from the Android App's own data handling, when your browser requests this webpage, the hosting provider (GitHub Pages) may process technical request information—including your IP address and browser information (such as user-agent and standard HTTPS request metadata)—to deliver and secure the webpage, subject to GitHub's own hosting and privacy practices.
-7. Advertising, Analytics, Accounts, and Third-Party SDKs #
+    li {
+      margin: 0.4rem 0;
+    }
 
-Based on the App's source code and resolved release dependencies:
+    a {
+      color: var(--accent);
+      text-underline-offset: 2px;
+    }
 
-No Advertising: The App displays no advertisements, includes no ad network SDKs, and does not access the Android Advertising ID.
-No Analytics or Tracking SDKs: The App contains no analytics, telemetry, user-profiling, or third-party crash-reporting SDKs.
-No User Accounts or Backend Servers: The App offers no account registration, login, cloud saves, social features, or in-app purchases, and communicates with no developer-operated backend.
-Self-Contained Policy Page: This Privacy Policy webpage is static HTML with embedded styling. It loads no third-party scripts, analytics tools, advertising trackers, fonts, or external CDN resources.
-8. Managing and Deleting Your Locally Stored Preferences #
+    a:hover {
+      color: var(--accent-hover);
+    }
 
-You can remove the App's locally stored preferences from your device at any time:
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+      border-radius: 3px;
+    }
 
-Clear App Storage: Open Android Settings → Apps → Ranglume → Storage & cache → Clear storage (wording may vary by Android version or device manufacturer) to reset all six stored preferences on the device.
-Uninstall the App: Uninstalling Ranglume removes the local user_settings.preferences_pb file from that device's internal app storage.
-Important Note Regarding Backups: Clearing app storage or uninstalling the App removes only the local copy stored on that device; it does not delete existing backup copies that Android Backup or device transfer may have previously created or synced to your Google Account or another device. Backup availability, retention, and deletion for those backup copies are controlled by Android, your device manufacturer, and applicable Google Account settings, where you can manage or disable device backup settings.
+    .heading-anchor {
+      margin-left: 0.4rem;
+      font-size: 0.85em;
+      font-weight: 400;
+      text-decoration: none;
+      color: var(--text-muted);
+      opacity: 0.65;
+    }
 
-9. Children’s Privacy and Intended Audience #
+    h2:hover .heading-anchor,
+    .heading-anchor:focus-visible {
+      opacity: 1;
+      color: var(--accent);
+    }
 
-Ranglume: Colour Memory is intended for adults aged 18 and over. It is not designed for, directed to, or intended for use by children.
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background-color: var(--code-bg);
+      padding: 0.12rem 0.35rem;
+      border-radius: 4px;
+    }
 
-Within the Android App itself, Ranglume: Colour Memory includes no user accounts, text input fields, social features, advertisements, analytics SDKs, or developer-operated backend servers, and the App itself is not built to collect or transmit personal information from anyone.
+    .table-wrap {
+      overflow-x: auto;
+      margin: 1rem 0 1.25rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background-color: var(--surface);
+    }
 
-Separate from the App’s on-device functionality, if someone voluntarily emails the contact address listed in Section 11, the sender’s email address, message contents, and any information included in that message are processed outside the App by the email services used to transmit and receive that correspondence. If a parent or guardian believes a child has voluntarily sent personal information by email, they may contact the developer at the Section 11 address to inquire about that correspondence.
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.93rem;
+      text-align: left;
+    }
 
-10. Changes to This Privacy Policy #
+    th, td {
+      padding: 0.7rem 0.85rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
 
-If future updates to Ranglume: Colour Memory introduce new storage, permissions, online features, or third-party services, this Privacy Policy will be updated before those changes take effect and the Effective / Last Updated Date at the top of this page will be revised accordingly.
+    th {
+      background-color: var(--surface-muted);
+      font-weight: 600;
+    }
 
-11. Contact #
+    tr:last-child td {
+      border-bottom: none;
+    }
 
-If you have questions about this Privacy Policy or how Ranglume: Colour Memory handles local settings on your device, please contact:
+    footer.page-footer {
+      border-top: 1px solid var(--border);
+      padding: 1.5rem 1.25rem 2.5rem;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="page-header">
+    <div class="container">
+      <p class="brand-eyebrow">Ranglume: Colour Memory</p>
+      <h1>Privacy Policy for Ranglume: Colour Memory</h1>
+      <p class="meta-line">
+        <strong>Effective / Last Updated Date:</strong>
+        15 December 2026
+      </p>
+      <p class="meta-line">
+        <strong>Application Package:</strong> <code>com.karanbhatia.colourmemorychess</code> (displayed in-app as <strong>Ranglume</strong>)
+      </p>
+      <p class="meta-line">
+        <strong>Developer:</strong> Karan Bhatia
+      </p>
+    </div>
+  </header>
 
-Developer: Karan Bhatia
-Email: kbkary@gmail.com
-Ranglume: Colour Memory · Privacy Policy
+  <main class="container">
+    <section class="summary-card" aria-labelledby="overview-heading">
+      <h2 id="overview-heading">At a Glance</h2>
+      <ul>
+        <li><strong>Developer-controlled data collection:</strong> Ranglume: Colour Memory does not require an account, does not ask for personal information, and does not transmit data to developer servers or analytics/ad services.</li>
+        <li><strong>Local settings only:</strong> Only six non-personal app preferences are saved locally on your device. Active game boards, scores, and move history stay in temporary memory during play and are not saved as persistent history.</li>
+        <li><strong>No internet permission:</strong> The App does not request Android's <code>INTERNET</code> permission. Tapping <em>Privacy Policy</em> on the Home screen opens this webpage in your device's external web browser.</li>
+        <li><strong>OS backup &amp; platform behaviour:</strong> If Android Backup or Device Transfer is enabled on your device, Android/Google backup services may back up or transfer your local settings file according to your device and Google Account settings.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="who-we-are">
+      <h2 id="who-we-are">
+        1. Scope and Developer Identity
+        <a class="heading-anchor" href="#who-we-are" aria-label="Link to Scope and Developer Identity">#</a>
+      </h2>
+      <p>
+        This Privacy Policy describes how the Android mobile application
+        <strong>Ranglume: Colour Memory</strong> (displayed in-app as <strong>Ranglume</strong>, referred to in this policy as
+        <strong>&ldquo;the App&rdquo;</strong>) handles information on your device.
+      </p>
+      <p>
+        The App is published by <strong>Karan Bhatia</strong>.
+        This policy also applies to this static Privacy Policy webpage hosted at
+        <a href="https://kbkary-lab.github.io/colour-memory-chess-privacy/">https://kbkary-lab.github.io/colour-memory-chess-privacy/</a>.
+      </p>
+    </section>
+
+    <section aria-labelledby="local-preferences">
+      <h2 id="local-preferences">
+        2. Preferences Stored Locally on Your Device
+        <a class="heading-anchor" href="#local-preferences" aria-label="Link to Preferences Stored Locally on Your Device">#</a>
+      </h2>
+      <p>
+        To remember your choices between app launches, the App stores six non-personal settings locally inside its private Android Jetpack DataStore file
+        (<code>datastore/user_settings.preferences_pb</code>):
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Setting</th>
+              <th scope="col">Stored Key</th>
+              <th scope="col">Default Value</th>
+              <th scope="col">Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Sound Effects</td>
+              <td><code>sound_enabled</code></td>
+              <td>Enabled (<code>true</code>)</td>
+              <td>Controls whether local sound effects play during UI and board interactions.</td>
+            </tr>
+            <tr>
+              <td>Haptics</td>
+              <td><code>haptics_enabled</code></td>
+              <td>Enabled (<code>true</code>)</td>
+              <td>Controls whether tactile vibration feedback plays on supported devices using Android's <code>VIBRATE</code> permission.</td>
+            </tr>
+            <tr>
+              <td>Reduced Motion</td>
+              <td><code>reduced_motion</code></td>
+              <td>Disabled (<code>false</code>)</td>
+              <td>Minimizes peg animations, screen transitions, and ambient backdrop particle effects.</td>
+            </tr>
+            <tr>
+              <td>Colour Assist</td>
+              <td><code>colour_assist</code></td>
+              <td>Disabled (<code>false</code>)</td>
+              <td>Displays distinct geometric symbols alongside colour names on the target indicator and revealed pegs.</td>
+            </tr>
+            <tr>
+              <td>Selected Level</td>
+              <td><code>selected_level</code></td>
+              <td>Level <code>3</code></td>
+              <td>Remembers your last selected level in Level Select (Levels 1&ndash;3 in Solo mode; Level 3 in VS Computer mode).</td>
+            </tr>
+            <tr>
+              <td>Selected Visual Theme</td>
+              <td><code>selected_theme</code></td>
+              <td><code>DEFAULT</code> (Royal Mahogany)</td>
+              <td>Remembers your chosen visual theme: Royal Mahogany, Enchanted Forest, Midnight Rain, Deep Ocean, Crystal Stream, or Cozy Hearth.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>
+        These six entries contain configuration choices only. The App does not store names, email addresses, contacts, device identifiers, advertising IDs, or location data, and does not use <code>SharedPreferences</code>, local SQL/Room databases, or external storage files.
+      </p>
+    </section>
+
+    <section aria-labelledby="ephemeral-gameplay">
+      <h2 id="ephemeral-gameplay">
+        3. Temporary In-Memory Gameplay State
+        <a class="heading-anchor" href="#ephemeral-gameplay" aria-label="Link to Temporary In-Memory Gameplay State">#</a>
+      </h2>
+      <p>
+        All active gameplay and match state&mdash;including peg positions, target colours, player and computer scores, combos, move counts, accuracy percentages, the computer opponent's observations of revealed pegs during a round, and temporary session or UI deduplication identifiers&mdash;is kept in temporary device memory (RAM) and short-lived Android UI/navigation state during play. Temporary gameplay and round-summary results state (such as final score, opponent score, move counts, accuracy, best combo, and pegs collected) may remain in memory and Android UI/navigation state while the Results screen is displayed.
+      </p>
+      <p>
+        The App does not maintain persistent match history, career statistics, high-score tables, or leaderboards, and does not write match records to disk or transmit them off your device. Temporary gameplay and results state is cleared when replaced by a new round or navigation flow, and is disposed of when the relevant app session ends (for example, when the App task or process is closed).
+      </p>
+    </section>
+
+    <section aria-labelledby="network-and-limitations">
+      <h2 id="network-and-limitations">
+        4. Network Access, Permissions, and Technical Limitations
+        <a class="heading-anchor" href="#network-and-limitations" aria-label="Link to Network Access, Permissions, and Technical Limitations">#</a>
+      </h2>
+      <p>
+        The App declares only the standard <code>android.permission.VIBRATE</code> permission (used solely for haptic feedback when Haptics is enabled) and a package-visibility <code>&lt;queries&gt;</code> entry for external <code>https</code> browser links. The App does <strong>not</strong> request <code>android.permission.INTERNET</code> or <code>ACCESS_NETWORK_STATE</code>, contains no HTTP clients or embedded WebViews, and requests no sensitive runtime permissions (such as location, camera, microphone, contacts, notifications, or storage).
+      </p>
+      <h3>What the absence of internet permission does and does not guarantee</h3>
+      <p>
+        Because the App does not request internet permission, the App's own code cannot initiate direct network connections to developer servers or third-party endpoints. However, the absence of internet permission inside the App binary does not prevent network activity performed outside the App by your operating system, app store, or browser:
+      </p>
+      <ul>
+        <li>
+          <strong>Android Backup Services:</strong> If Android Backup is enabled in your device and Google Account settings, the Android operating system may transmit backed-up preference data to Google's backup servers outside the App's direct control (see Section 5).
+        </li>
+        <li>
+          <strong>Google Play &amp; OS Diagnostics:</strong> Depending on your Android and Google Play settings, Google Play Services and the Android OS may collect or transmit standard store, update, or stability telemetry (such as Android Vitals crash/ANR diagnostics) independently of the App.
+        </li>
+        <li>
+          <strong>External Browser Navigation:</strong> Opening the Privacy Policy link from the Home screen hands the static policy URL to your device's web browser, which uses its own network permission to load this page (see Section 6).
+        </li>
+      </ul>
+      <p>
+        When an internal error occurs (such as a settings read/write issue or failure to launch a browser), the App may write a brief technical warning to Android's on-device system log (<code>logcat</code>). These log entries contain no personal information, URLs, or gameplay records, and the App itself never transmits them off your device.
+      </p>
+    </section>
+
+    <section aria-labelledby="backup-and-transfer">
+      <h2 id="backup-and-transfer">
+        5. Android Backup and Device-to-Device Transfer
+        <a class="heading-anchor" href="#backup-and-transfer" aria-label="Link to Android Backup and Device-to-Device Transfer">#</a>
+      </h2>
+      <p>
+        The App supports Android's built-in backup and device transfer framework (<code>android:allowBackup="true"</code>). In the App's backup configuration (<code>backup_rules.xml</code> for Android 11 and earlier; <code>data_extraction_rules.xml</code> for Android 12 and later), cloud backup and device-to-device transfer are scoped specifically to the local preferences file:
+        <code>datastore/user_settings.preferences_pb</code>.
+      </p>
+      <p>
+        If Android Backup or device-to-device transfer is enabled on your device, Android and Google backup services may automatically back up your six saved preferences to your Google Account or transfer them to a new device during setup. Backup availability, retention, and deletion are controlled by Android, your device manufacturer, and applicable Google Account settings (and subject to their respective backup policies), rather than by the App. The developer has no access to your backups.
+      </p>
+    </section>
+
+    <section aria-labelledby="external-link">
+      <h2 id="external-link">
+        6. Static Privacy Policy Link &amp; Webpage Hosting
+        <a class="heading-anchor" href="#external-link" aria-label="Link to Static Privacy Policy Link and Webpage Hosting">#</a>
+      </h2>
+      <p>
+        The App's Home screen provides a <strong>Privacy Policy</strong> button. Tapping it launches an external web browser installed on your device (via an Android <code>ACTION_VIEW</code> / <code>CATEGORY_BROWSABLE</code> intent) to open this static webpage hosted on <strong>GitHub Pages</strong> at:
+        <a href="https://kbkary-lab.github.io/colour-memory-chess-privacy/">https://kbkary-lab.github.io/colour-memory-chess-privacy/</a>.
+      </p>
+      <ul>
+        <li><strong>App Data Handling:</strong> The App itself does not append query parameters, user identifiers, local preferences, or gameplay values to the URL, does not perform web requests itself, and does not receive web server access logs. Standard Android intent handling may notify the chosen browser of the launching app package, and the visited link may appear in your browser history according to your browser settings.</li>
+        <li><strong>Webpage Hosting (GitHub Pages):</strong> Separate from the Android App's own data handling, when your browser requests this webpage, the hosting provider (<strong>GitHub Pages</strong>) may process technical request information&mdash;including your IP address and browser information (such as user-agent and standard HTTPS request metadata)&mdash;to deliver and secure the webpage, subject to GitHub's own hosting and privacy practices.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="third-party-services">
+      <h2 id="third-party-services">
+        7. Advertising, Analytics, Accounts, and Third-Party SDKs
+        <a class="heading-anchor" href="#third-party-services" aria-label="Link to Advertising, Analytics, Accounts, and Third-Party SDKs">#</a>
+      </h2>
+      <p>Based on the App's source code and resolved release dependencies:</p>
+      <ul>
+        <li><strong>No Advertising:</strong> The App displays no advertisements, includes no ad network SDKs, and does not access the Android Advertising ID.</li>
+        <li><strong>No Analytics or Tracking SDKs:</strong> The App contains no analytics, telemetry, user-profiling, or third-party crash-reporting SDKs.</li>
+        <li><strong>No User Accounts or Backend Servers:</strong> The App offers no account registration, login, cloud saves, social features, or in-app purchases, and communicates with no developer-operated backend.</li>
+        <li><strong>Self-Contained Policy Page:</strong> This Privacy Policy webpage is static HTML with embedded styling. It loads no third-party scripts, analytics tools, advertising trackers, fonts, or external CDN resources.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="managing-and-deleting-data">
+      <h2 id="managing-and-deleting-data">
+        8. Managing and Deleting Your Locally Stored Preferences
+        <a class="heading-anchor" href="#managing-and-deleting-data" aria-label="Link to Managing and Deleting Your Locally Stored Preferences">#</a>
+      </h2>
+      <p>You can remove the App's locally stored preferences from your device at any time:</p>
+      <ol>
+        <li><strong>Clear App Storage:</strong> Open Android <strong>Settings &rarr; Apps &rarr; Ranglume &rarr; Storage &amp; cache &rarr; Clear storage</strong> (wording may vary by Android version or device manufacturer) to reset all six stored preferences on the device.</li>
+        <li><strong>Uninstall the App:</strong> Uninstalling Ranglume removes the local <code>user_settings.preferences_pb</code> file from that device's internal app storage.</li>
+      </ol>
+      <p>
+        <strong>Important Note Regarding Backups:</strong> Clearing app storage or uninstalling the App removes only the local copy stored on that device; it does <strong>not</strong> delete existing backup copies that Android Backup or device transfer may have previously created or synced to your Google Account or another device. Backup availability, retention, and deletion for those backup copies are controlled by Android, your device manufacturer, and applicable Google Account settings, where you can manage or disable device backup settings.
+      </p>
+    </section>
+
+    <section aria-labelledby="childrens-privacy">
+      <h2 id="childrens-privacy">
+        9. Children&rsquo;s Privacy and Intended Audience
+        <a class="heading-anchor" href="#childrens-privacy" aria-label="Link to Children's Privacy and Intended Audience">#</a>
+      </h2>
+      <p>
+        <strong>Ranglume: Colour Memory is intended for adults aged 18 and over.</strong> It is not designed for, directed to, or intended for use by children.
+      </p>
+      <p>
+        Within the Android App itself, Ranglume: Colour Memory includes no user accounts, text input fields, social features, advertisements, analytics SDKs, or developer-operated backend servers, and the App itself is not built to collect or transmit personal information from anyone.
+      </p>
+      <p>
+        Separate from the App&rsquo;s on-device functionality, if someone voluntarily emails the contact address listed in Section 11, the sender&rsquo;s email address, message contents, and any information included in that message are processed outside the App by the email services used to transmit and receive that correspondence. If a parent or guardian believes a child has voluntarily sent personal information by email, they may contact the developer at the Section 11 address to inquire about that correspondence.
+      </p>
+    </section>
+
+    <section aria-labelledby="policy-changes">
+      <h2 id="policy-changes">
+        10. Changes to This Privacy Policy
+        <a class="heading-anchor" href="#policy-changes" aria-label="Link to Changes to This Privacy Policy">#</a>
+      </h2>
+      <p>
+        If future updates to Ranglume: Colour Memory introduce new storage, permissions, online features, or third-party services, this Privacy Policy will be updated before those changes take effect and the Effective / Last Updated Date at the top of this page will be revised accordingly.
+      </p>
+    </section>
+
+    <section aria-labelledby="contact">
+      <h2 id="contact">
+        11. Contact
+        <a class="heading-anchor" href="#contact" aria-label="Link to Contact">#</a>
+      </h2>
+      <p>
+        If you have questions about this Privacy Policy or how Ranglume: Colour Memory handles local settings on your device, please contact:
+      </p>
+      <ul>
+        <li>
+          <strong>Developer:</strong> Karan Bhatia
+        </li>
+        <li>
+          <strong>Email:</strong>
+          <a href="mailto:kbkary@gmail.com">kbkary@gmail.com</a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <div class="container">
+      <p>
+        Ranglume: Colour Memory &middot; Privacy Policy
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
